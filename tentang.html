@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - KasirWarung</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --warna-hijau-tua: #4E6C50;
+            --warna-coklat: #A68B5C;
+            --warna-bg: #FAFAF5;
+            --warna-teks: #2C3E2E;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif; /* Update Font */
+            background-color: var(--warna-bg);
+            color: var(--warna-teks);
+        }
+        .navbar-custom {
+            background-color: var(--warna-hijau-tua) !important;
+        }
+        .header-page {
+            background-color: var(--warna-hijau-tua);
+            color: white;
+            padding: 100px 0 60px 0;
+            margin-bottom: 50px;
+            border-bottom-left-radius: 50px; /* Lengkungan estetis */
+            border-bottom-right-radius: 50px;
+        }
+        .card-tim {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Shadow lebih halus */
+            background: white;
+            transition: 0.3s;
+            max-width: 400px; /* Batasi lebar agar tidak terlalu besar */
+            margin: 0 auto; /* Tengah */
+        }
+        .card-tim:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(78, 108, 80, 0.2);
+        }
+        .foto-tim {
+            height: 220px;
+            background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--warna-hijau-tua);
+        }
+        footer {
+            background-color: #2C3E2E;
+            color: #EFEFE8;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+               <i class="bi bi-shop-window me-2"></i> KasirWarung
+            </a>
+            <div class="ms-auto">
+                <a href="index.html" class="btn btn-outline-light btn-sm rounded-pill px-4 fw-bold">
+                    <i class="bi bi-arrow-left me-1"></i> Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="header-page text-center">
+        <div class="container mt-4">
+            <h1 class="display-5 fw-bold mb-3">Tentang Kami</h1>
+            <p class="lead opacity-75">Kenalan dengan kreator di balik KasirWarung</p>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <div class="row justify-content-center text-center mb-5">
+            <div class="col-md-8">
+                <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill">🚀 Misi Project</span>
+                <h3 class="fw-bold mb-3" style="color: var(--warna-hijau-tua);">Digitalisasi Warung Indonesia</h3>
+                <p class="text-muted fs-5">
+                    "KasirWarung dikembangkan sebagai solusi digital sederhana untuk membantu jutaan UMKM 
+                    beralih dari pencatatan manual ke sistem otomatis yang transparan dan efisien."
+                </p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-5 col-md-6">
+                <div class="card card-tim text-center h-100 pb-3">
+                    <div class="foto-tim">
+                        <i class="bi bi-person-bounding-box" style="font-size: 6rem;"></i>
+                    </div>
+                    <div class="card-body mt-2">
+                        <h3 class="fw-bold mb-1">Rosalina Elyakim</h3>
+                        <p class="text-secondary fw-bold mb-3">NIM: 231110074</p>
+                        
+                        <hr class="w-50 mx-auto my-4 opacity-25">
+                        
+                        <div class="d-flex justify-content-center gap-2 mb-3">
+                            <span class="badge bg-success rounded-pill px-3 py-2">Founder</span>
+                            <span class="badge bg-dark rounded-pill px-3 py-2">Developer</span>
+                        </div>
+                        
+                        <p class="card-text text-muted small px-3">
+                            Mahasiswa Informatika Universitas Mercu Buana Yogyakarta. 
+                            Berfokus pada pengembangan solusi teknologi tepat guna untuk masyarakat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4">
+        <div class="container">
+            <p class="mb-0 small opacity-75">&copy; 2025 KasirWarung Project. Dibuat oleh Rosalina Elyakim.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
